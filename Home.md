@@ -1,0 +1,7 @@
+Welcome to the Ollivanders2 wiki!
+
+Ollivanders2 is an update to the original Ollivanders plugin for Bukkit created by cakenggt.  Development on Ollivanders2 is as-needed to support our server but we wanted to share fixes/updates with anyone else that may be running Ollivanders.
+
+Ollivanders2 is currently in use on pottercraft.net.
+
+Mischief managed!
