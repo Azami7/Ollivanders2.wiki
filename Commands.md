@@ -7,7 +7,7 @@
 * wands - gives a complete set of wands
 * books - gives a complete set of spell books
 * items - gives a complete set of items
-* house - view and manage houses and house points
+* house - view and manage houses and house points, see [[Houses]]
 * debug - toggles debug mode
 * reload - reload plugin configs
 
