@@ -25,6 +25,8 @@ Set whether witches will drop a random wand on death.
 
 Whether divination is enabled on your server, the default divination block (GLASS), the max duration (in milliseconds) of a divination spell, and the max duration in the future it will be set (default is 7 days).
 
+Note: Divination may not be working at all.  This is part of the original Ollivanders plugin and we have had issues getting it to work on our servers.  
+
 ## Death Exp Loss 
 
     deathExpLoss: false
