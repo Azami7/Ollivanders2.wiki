@@ -1,0 +1,85 @@
+# Configuration
+
+The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2 directory in your server's directory.  
+
+_**It is recommended you read carefully before changing the values.**_
+
+## Death Exp Loss 
+
+    deathExpLoss: false
+
+When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that use player death.
+
+## Book Learning 
+
+    bookLearning: true
+
+When this is set to true, players will only be able to use spells they have learned by reading in a book.  This is useful if you want to make your game play more like the HP books where wizards cannot cast a spell just because they have see it cast by someone else.
+
+## Floo Powder
+
+    flooPowder: REDSTONE
+
+The block type to be used for floo powder.
+
+## Broomsticks
+
+    broomstick: STICK
+
+The object type to be user for broomsticks.
+
+## Houses 
+
+    houses: false
+
+Set whether Ollivanders2 houses are enabled.  
+
+**IMPORTANT:** Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
+
+## Zones
+
+Zones can be used to protect your world from the effects of certain spells.  We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
+
+By default, all spells are allowed on the server.
+
+First, choose if you want to list all the spells that are allowed, or the ones that are not.  Usually you want to go with whichever list is shortest.  You do not need to set both.
+
+    allowed-spells:
+      - INFORMOUS
+      - APPARATE  
+
+**allowed-spells** will create a whitelist of spells.  Only spells listed here will allowed on your server and spells not listed here will not work.
+
+    disallowed-spells:
+      - CRUCIO
+      - INCENDIO    
+
+**disallowed-spells** will create a blacklist of spells.  These spells will not work on your server but all spells not listed here will work.
+
+### World Zones
+
+    zones:
+      default-world:
+        type: World
+        world: world
+        allowed-spells:
+          - 
+        disallowed-spells:
+          -
+
+You can set the spell whitelist or blacklist by world to affect the entire world.
+
+      default-cuboid:
+        type: Cuboid
+        world: world
+        area: 0 0 0 0 0 0
+        allowed-spells:
+          - 
+        disallowed-spells:
+          - 
+
+You can set spell whitelists and blacklists in specific cuboid areas.
+
+    area: 0 0 0 50 25 100
+
+Define the area using the x y z coordinates of two diagonal corners of the cuboid.  
