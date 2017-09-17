@@ -4,6 +4,27 @@ The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2
 
 _**It is recommended you read carefully before changing the values.**_
 
+## Spell Chat Dropoff
+
+    chatDropoff: 50
+
+The distance that other players will see spells cast in chat.
+
+## Witch Wand Drop
+
+    witchDrop: false
+
+Set whether witches will drop a random wand on death.
+
+## Divination
+
+    divination: true
+    divinationBlock: 20
+    divinationMaxDuration: 86400000
+    divinationMaxStartOffset: 604800000
+
+Whether divination is enabled on your server, the default divination block (GLASS), the max duration (in milliseconds) of a divination spell, and the max duration in the future it will be set (default is 7 days).
+
 ## Death Exp Loss 
 
     deathExpLoss: false
