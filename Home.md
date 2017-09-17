@@ -4,17 +4,10 @@ Ollivanders2 is an update to the original Ollivanders plugin for Bukkit created 
 
 Ollivanders2 is currently in use on pottercraft.net.
 
-## Commands
+## Table of Contents
 
-/Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin.
+* [[Commands]]
+* [[Configuration]]
+* [[Houses]]
 
-****Subcommands****
-
-* wands - gives all wands
-* books - gives all books
-* items - gives all items
-* debug - toggles debug mode
-* reload - reload plugin configs
-
-
-****Mischief managed!****
+## Mischief managed!
