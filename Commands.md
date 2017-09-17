@@ -1,0 +1,14 @@
+# Ollivanders2 Commands
+
+/Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin.
+
+## Subcommands
+
+* wands - gives a complete set of wands
+* books - gives a complete set of spell books
+* items - gives a complete set of items
+* house - view and manage houses and house points
+* debug - toggles debug mode
+* reload - reload plugin configs
+
+All Ollivanders2 commands are Op-only.
