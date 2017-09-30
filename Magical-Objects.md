@@ -1,1 +1,50 @@
-_in progress_
+# Ollivanders2 Magical Objects
+
+There are many magical objects in the Ollivanders2 plugin.  
+
+## Wands
+
+_documentation coming soon_
+
+## Brooms
+
+_documentation coming soon_
+
+## Spell Books
+
+With [bookLearning](https://github.com/Azami7/Ollivanders2/wiki/Configuration#book-learning) enabled, the Ollivanders2 books are necessary for players to learn spells.  Once a player reads a spell book, they will be able to cast the spells described in that book.  
+
+Use the /ollivanders2 book [command](https://github.com/Azami7/Ollivanders2/wiki/Commands) to get Ollivanders2 books.
+
+## Vanishing Cabinets
+
+[Vanishing cabinets](http://harrypotter.wikia.com/wiki/Vanishing_Cabinet) can be used to connect two locations in the wizarding world.  Unlike other forms of magical transportation, vanishing cabinets counter at least some defensive spells, such as the protections around Hogwarts against apparating. 
+
+A vanishing cabinet must be constructed very precisely. The diagram below must be followed at minimum. A sign at feet level should be placed that has the world name one wants to travel to on the first line, the x on the second line, the y on the third line, and the z on the fourth line. The x, y, and z coordinates must be in whole numbers. It is recommended you get this by using the "block" coordinates you see in your F3 view (not the "XYZ" coordinates). A corresponding cabinet must be built at the exact location specified by the first's sign, and it's sign must specify the first's location.
+
+    foot level
+    - O -
+    O S O
+    - O -
+
+    eye level
+    - O -
+    O a O
+    - O -
+
+    1 above head
+    - - -
+    - O -
+    - - -
+
+    key:
+    O   - Non-air block
+    a   - Air block
+    S   - Sign
+    -   - Does not matter
+
+Once the two cabinets have been built, you can cast the vanishing cabinet repair spell at the sign in one of them. It is recommended that you stand inside of the door block when you cast the spell, to keep the door from interfering with the spell. If everything was successful, you will now be able to walk into the cabinet and arrive at the second location. Items and other entities can also be placed in the cabinet and arrive at the twin cabinet.  Any ornamentation can be built around the structure after you have constructed it.
+
+## Portkeys
+
+_documentation coming soon_
