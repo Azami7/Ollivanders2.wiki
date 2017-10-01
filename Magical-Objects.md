@@ -14,7 +14,7 @@ A broomstick is made by creating a broomstick and then enchanting it to fly.
 
 Broomstick recipe:
 
-![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick+recipe.png)
+![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick_recipe.png)
 
 Once you have crafted the broomstick, you can enchant it to fly with the right spell.
 
