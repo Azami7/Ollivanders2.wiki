@@ -8,7 +8,15 @@ _documentation coming soon_
 
 ## Brooms
 
-_documentation coming soon_
+One of the most popular forms of transportation for wizards, especially underage wizards, is by [broomstick](http://harrypotter.wikia.com/wiki/Broomstick).
+
+A broomstick is made by creating a broomstick and then enchanting it to fly.  
+
+Broomstick recipe:
+
+![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick+recipe.png)
+
+Once you have crafted the broomstick, you can enchant it to fly with the right spell.
 
 ## Spell Books
 
