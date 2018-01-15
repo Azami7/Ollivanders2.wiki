@@ -39,6 +39,8 @@ When this is set to true, players will lose their spell experience on death.  It
 
 When this is set to true, players will only be able to use spells they have learned by reading in a book.  This is useful if you want to make your game play more like the HP books where wizards cannot cast a spell just because they have see it cast by someone else.
 
+Every time a player reads a book, their spell experience for all spells in that book increase by 1 until the player's spell level is 25. 
+
 ## Floo Powder
 
     flooPowder: REDSTONE
