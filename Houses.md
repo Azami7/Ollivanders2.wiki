@@ -10,6 +10,10 @@ Houses are disabled by default.  To enable houses, make sure the following line 
 
 **IMPORTANT:** Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
 
+## Command
+
+/Ollivanders2 house
+
 ## House Sub-Commands
 
 * list - lists Ollivanders2 houses and house membership
