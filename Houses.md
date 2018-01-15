@@ -12,9 +12,9 @@ Houses are disabled by default.  To enable houses, make sure the following line 
 
 ## Command
 
-/Ollivanders2 house
+    /ollivanders2 house
 
-## House Sub-Commands
+## Sub-Commands
 
 * list - lists Ollivanders2 houses and house membership
 * sort - sort a player in to a house
