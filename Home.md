@@ -9,5 +9,6 @@ Ollivanders2 is currently in use on pottercraft.net.
 * [[Commands]]
 * [[Configuration]]
 * [[Houses]]
+* [[Books]]
 
 ## Mischief managed!
