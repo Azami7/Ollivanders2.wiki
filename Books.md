@@ -11,4 +11,4 @@ Sub-Commands:
 * list
 * allbooks
 * give
-* <book title>
+* _book title_
