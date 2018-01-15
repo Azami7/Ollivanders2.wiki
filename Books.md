@@ -4,7 +4,7 @@ As of version 2.2.5, Ollivanders2 has a new book system. Earlier versions of the
 
 ## Config
 
-The only configuration related to books is [[Configuration#book-learning]](Book Learning). 
+The only configuration related to books is [[Configuration#book-learning|Book Learning]]. 
 
 ## Command
 
