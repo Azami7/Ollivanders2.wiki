@@ -61,6 +61,24 @@ Set whether Ollivanders2 houses are enabled.
 
 **IMPORTANT:** Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
 
+## Spell Journal
+
+    spellJournal: true
+
+Sets whether player's spell experience will be logged in a book in the player's inventory called Spell Journal.
+
+## Non-Verbal Spell Casting
+
+    nonVerbalSpellCasting: true
+
+Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
+
+## Hostile Mob Animagi
+
+    hostileMobAnimagi: false
+
+Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
+
 ## Zones
 
 Zones can be used to protect your world from the effects of certain spells.  We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
