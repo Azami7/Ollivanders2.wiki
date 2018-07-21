@@ -9,7 +9,7 @@ Ollivanders2 is currently in use on pottercraft.net.
 * 140 spells cast with incantations
 * Wandmaking and wandlore
 * Spellbooks that let you pass on your knowledge and power
-* Cat post to let you send messages and items to your friends
+* Cat or owl post to let you send messages and items to your friends
 * Configuration that allows you to turn the plugin on or off for your world or regions
 * Vanishing Cabinets
 * Floo Powder and Floo Network
