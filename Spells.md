@@ -10,3 +10,6 @@ Most spells will fire off a spell projectile, which moves forward along the play
 
 Certain spells will spawn a stationary spell object. These objects have a radius of effect. Shield spells are an example of this type of behavior.
 
+## Apparition
+
+Apparition is one of the fastest ways to get around.  To apparate to a location simply say “apparate x y z” where x, y, z is the coordinates of your intended destination.  The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.  Alternatively, you can apparate to the location of your cursor by just saying “apparate”.  If there are entities near you when you apparate, they will be taken with you by side-along apparition.
