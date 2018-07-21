@@ -1,4 +1,4 @@
-# Configuration
+## Overview
 
 The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2 directory in your server's directory.  
 
