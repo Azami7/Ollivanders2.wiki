@@ -4,7 +4,9 @@ There are many magical objects in the Ollivanders2 plugin.
 
 ## Wands
 
-_documentation coming soon_
+The creation of wands is a highly guarded secret, the information on which is stored in *The Secrets of Wandlore*. The wands in this plugin are represented by sticks with special lore. There are 16 different types of wands using 4 woods and 4 cores. Each player has a destined wand type. You can see if a wand is your destined type by right clicking while holding it. If it is your destined type, then you will hear the level-up sound and a particle effect will play. Casting spells using a wand not of your destined type will half the effectiveness of the spell.
+
+The first time you cast a spell with a wand, the wand will ally itself to you. This can only be changed by losing your wand to a disarming spell.
 
 ## Brooms
 
@@ -17,12 +19,6 @@ Broomstick recipe:
 ![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick_recipe.png)
 
 Once you have crafted the broomstick, you can enchant it to fly with the right spell.
-
-## Spell Books
-
-With [bookLearning](https://github.com/Azami7/Ollivanders2/wiki/Configuration#book-learning) enabled, the Ollivanders2 books are necessary for players to learn spells.  Once a player reads a spell book, they will be able to cast the spells described in that book.  
-
-Use the /ollivanders2 book [command](https://github.com/Azami7/Ollivanders2/wiki/Commands) to get Ollivanders2 books.
 
 ## Vanishing Cabinets
 
