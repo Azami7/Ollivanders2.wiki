@@ -4,6 +4,21 @@ Ollivanders2 is an update to the original Ollivanders plugin for Bukkit created 
 
 Ollivanders2 is currently in use on pottercraft.net.
 
+## Features
+
+* 140 spells cast with incantations
+* Wandmaking and wandlore
+* Spellbooks that let you pass on your knowledge and power
+* Cat post to let you send messages and items to your friends
+* Configuration that allows you to turn the plugin on or off for your world or regions
+* Vanishing Cabinets
+* Floo Powder and Floo Network
+* Apparition
+* Deathly Hallows
+* Potions
+* Lycanthropy
+* Chat Dropoff
+
 ## Table of Contents
 
 * [[Commands]]
