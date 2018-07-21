@@ -20,5 +20,3 @@ Ollivanders2 is currently in use on pottercraft.net.
 * Chat Dropoff
 
 ## Mischief managed!
-
-Some of this wiki is taken from the original Ollivander's documentation found [here](https://dev.bukkit.org/projects/ollivanders).
