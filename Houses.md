@@ -1,4 +1,4 @@
-# Houses
+## Overview
 
 As of version 2.2.3, Ollivanders2 supports houses and house points.  Houses, house members, and house points are saved in the /Ollivanders2 directory and will persist between restarts of your server.
 
