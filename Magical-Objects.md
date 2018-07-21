@@ -22,9 +22,9 @@ Once you have crafted the broomstick, you can enchant it to fly with the right s
 
 ## Vanishing Cabinets
 
-[Vanishing cabinets](http://harrypotter.wikia.com/wiki/Vanishing_Cabinet) can be used to connect two locations in the wizarding world.  Unlike other forms of magical transportation, vanishing cabinets counter at least some defensive spells, such as the protections around Hogwarts against apparating. 
+[Vanishing cabinets](http://harrypotter.wikia.com/wiki/Vanishing_Cabinet) can be used to connect two locations in the wizarding world.  Unlike other forms of magical transportation, vanishing cabinets counter at least some defensive spells, such as the protections around Hogwarts against apparating.
 
-A vanishing cabinet must be constructed very precisely. The diagram below must be followed at minimum. A sign at feet level should be placed that has the world name one wants to travel to on the first line, the x on the second line, the y on the third line, and the z on the fourth line. The x, y, and z coordinates must be in whole numbers. It is recommended you get this by using the "block" coordinates you see in your F3 view (not the "XYZ" coordinates). A corresponding cabinet must be built at the exact location specified by the first's sign, and it's sign must specify the first's location.
+A vanishing cabinet must be constructed very precisely. The diagram below must be followed at minimum. Any ornamentation can be built around the structure after you have constructed it, but at least this many blocks should be there in that configuration. A sign at feet level should be placed that has the world name one wants to travel to on the first line, the x on the second line, the y on the third line, and the z on the fourth line. The x, y, and z coordinates must be in whole numbers. It is recommended you get this by using the "block" coordinates you see in your F3 view (not the "XYZ" coordinates). A corresponding cabinet must be built at the exact location specified by the first's sign, and it's sign must specify the first's location.
 
     foot level
     - O -
