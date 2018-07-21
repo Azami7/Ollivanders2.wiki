@@ -1,3 +1,5 @@
+# Overview
+
 Spells are cast by first speaking the spell incantation in normal chat with a wand in your hand. These spell incantations do not take capitalization into account. If you turn book learning off, you do not have to be taught the spell or have read a spellbook with the incantation in it to cast the spell. After speaking the incantation, left clicking with the wand still in your hand will cast the spell, which takes the form of a rapidly moving ball of particle effects. Hitting living entities requires aiming for their eyes.
 
 The more times you have cast a spell, the more powerful it will become. If you have over 100 casts of a spell, then the spell is saved in your memory for nonverbal casting. Simply left click again and you can cast the spell as many times as you want. You can scroll forward through the spells you have mastered nonverbally by right clicking with the wand in your hand. Sneak and right click to scroll backwards. When you have reached the spell you wish to cast nonverbally, left clicking will cast it. You can then immediately cast the same spell again without scrolling back to it.
