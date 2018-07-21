@@ -19,11 +19,4 @@ Ollivanders2 is currently in use on pottercraft.net.
 * Lycanthropy
 * Chat Dropoff
 
-## Table of Contents
-
-* [[Commands]]
-* [[Configuration]]
-* [[Houses]]
-* [[Books]]
-
 ## Mischief managed!
