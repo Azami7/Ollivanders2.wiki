@@ -1,0 +1,1 @@
+Parts of this wiki are taken from the original Ollivander's documentation found [here](https://dev.bukkit.org/projects/ollivanders).
