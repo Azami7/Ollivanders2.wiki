@@ -10,6 +10,10 @@ Most spells will fire off a spell projectile, which moves forward along the play
 
 Certain spells will spawn a stationary spell object. These objects have a radius of effect. Shield spells are an example of this type of behavior.
 
+## Potions
+
+There are four potions that can only be made by wizards and the process for them is different from normal minecraft potion making. To craft a potion, you must have a cauldron full of water above a hot block.  Throw all of the ingredients and an empty glass bottle into the cauldron and right click with your wand.  If crafted correctly, this will create the potion.
+
 ## Apparition
 
 Apparition is one of the fastest ways to get around.  To apparate to a location simply say “apparate x y z” where x, y, z is the coordinates of your intended destination.  The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.  Alternatively, you can apparate to the location of your cursor by just saying “apparate”.  If there are entities near you when you apparate, they will be taken with you by side-along apparition.
