@@ -1,4 +1,4 @@
-# Ollivanders2 Commands
+## Overview
 
 /Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin.
 
