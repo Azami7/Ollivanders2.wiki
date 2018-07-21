@@ -2,6 +2,8 @@
 
 As of version 2.2.5, Ollivanders2 has a new book system. Earlier versions of the plugin use the original books which are documented [on the Ollivanders page on bukkit.org](https://dev.bukkit.org/projects/ollivanders/pages/spell-books).
 
+Through the `/ollivanders2 books` command, a server op has access to many pre-written spell books included in this plugin. These spell books explain the effects and usage of the various spells. Every spell in the plugin is mentioned in these books, and a small amount of experience with the spells is gained by reading the book.
+
 ## Config
 
 The only configuration related to books is [[bookLearning|Configuration#book-learning]]. 
