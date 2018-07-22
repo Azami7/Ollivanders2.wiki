@@ -12,7 +12,7 @@ Certain spells will spawn a stationary spell object. These objects have a radius
 
 ## Potions
 
-There are four potions that can only be made by wizards and the process for them is different from normal minecraft potion making. To craft a potion, you must have a cauldron full of water above a hot block.  Throw all of the ingredients and an empty glass bottle into the cauldron and right click with your wand.  If crafted correctly, this will create the potion.
+There are special potions that can only be made by wizards and the process for them is different from normal minecraft potion making. To craft a potion, you must have a cauldron full of water above a hot block.  Throw all of the ingredients and an empty glass bottle into the cauldron and right click with your wand.  If crafted correctly, this will create the potion.
 
 ## Apparition
 
