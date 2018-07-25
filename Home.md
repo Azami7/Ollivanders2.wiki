@@ -6,7 +6,7 @@ Ollivanders2 is currently in use on pottercraft.net.
 
 ## Features
 
-* 140 spells cast with incantations
+* 140+ spells cast with incantations
 * Wandmaking and wandlore
 * Spellbooks that let you pass on your knowledge and power
 * Cat or owl post to let you send messages and items to your friends
