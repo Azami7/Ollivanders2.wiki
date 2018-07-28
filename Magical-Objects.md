@@ -54,3 +54,7 @@ Once the two cabinets have been built, you can cast the vanishing cabinet repair
 [Portkeys](http://harrypotter.wikia.com/wiki/Portkey) are a magical form of transportation which allows an inanimate object to be enchanted such that, when touched, it will bring the person to a specific location.
 
 To create a portkey, cast the portkey creation spell and say the X, Y, Z coordinates of the location you want the portkey to teleport people to.  When this object is picked up, the holder and the entities around them will be transported to the destination.
+
+## Invisibility Cloak
+
+When worn, the invisibility cloak will make you totally invisible.  Other players will not be able to see you and your name will not show up when they press tab or use the /list command.  Creatures can't see you either and will be unable to target you.
