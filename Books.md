@@ -18,7 +18,7 @@ List all available books commands:
 
 Give yourself a specific book:
 
-    /ollivanders2 books give Standard Book of Spells Grade 1
+    /ollivanders2 books Standard Book of Spells Grade 1
 
 ## Sub-Commands
 
