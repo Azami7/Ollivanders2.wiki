@@ -28,7 +28,7 @@ Like spells, potions can be learned by reading the correct book. Potions books w
 
 All potion brewing requires:
 * A cauldron
-* A "hot" block (usually fire or lava)
+* A hot block (usually fire or lava)
 * Water
 * A glass bottle
 * Your wand
@@ -38,8 +38,8 @@ Steps for brewing a potion:
 
 1. Place the cauldron over the hot block. It must be directly above the hot block.
 2. Add water to the cauldron
-3. While facing the cauldron, place each ingredient in your left ("off") hand and crouch ("sneak). This will place the item in your left hand in to the cauldron.
-4. Once all ingredients have been added, place the glass in your left hand, hold your wand in your right ("primary") hand, and right-click your wand.
+3. While facing the cauldron, place each ingredient in your left (off) hand and crouch (sneak). This will place the item in your left hand in to the cauldron.
+4. Once all ingredients have been added, place the glass in your left hand, hold your wand in your right (primary) hand, and right-click your wand.
 
 Your potion will be placed in to your bottle. Be careful, using the wrong ingredients or the wrong amount will brew a potion, however the results may be unexpected.
 
