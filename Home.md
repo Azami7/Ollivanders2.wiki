@@ -19,4 +19,8 @@ Ollivanders2 is currently in use on pottercraft.net.
 * Lycanthropy
 * Chat Dropoff
 
+## Current Version 2.2.7
+
+Click [here](https://www.spigotmc.org/resources/ollivanders2.38992/) to download the plugin from Spigot.
+
 ## Mischief managed!
