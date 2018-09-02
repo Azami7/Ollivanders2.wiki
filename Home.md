@@ -21,6 +21,8 @@ Ollivanders2 is currently in use on pottercraft.net.
 
 ## Current Version 2.2.7
 
-Click [here](https://www.spigotmc.org/resources/ollivanders2.38992/) to download the plugin from Spigot.
+Click [here](https://www.spigotmc.org/resources/ollivanders2.38992/) to download the current version plugin from Spigot.
+
+Click [here](https://s3-us-west-2.amazonaws.com/pottercraft/Ollivanders2/Ollivanders2-2.2.7.1.jar) to download the incremental release 2.2.7.1.
 
 ## Mischief managed!
