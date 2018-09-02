@@ -1,3 +1,4 @@
+![Ministry of Magic](https://s3-us-west-2.amazonaws.com/pottercraft/Ministry+of+Magic+Crop.png)
 ## Overview
 
 The Floo Network can be used to travel to fireplaces across the server. To use the Floo Network, simply throw a handful of Floo Powder into a burning fireplace registered with the network. The fire will then begin to sparkle with the magical effect. Walk into the fire (it will not burn you), and speak your destination. If your destination is valid, you will be transported there. If it is invalid, you will be transported to a random fireplace.
