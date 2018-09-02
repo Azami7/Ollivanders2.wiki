@@ -1,3 +1,4 @@
+![Grimmauld Place](https://s3-us-west-2.amazonaws.com/pottercraft/Grimmauld+Place+Crop.png)
 ## Overview
 
 There are many magical objects in the Ollivanders2 plugin.  
