@@ -1,4 +1,4 @@
-![Hogwarts Great Hall](https://s3-us-west-2.amazonaws.com/pottercraft/Hogwarts_Great_Hall.png)
+![Hogwarts Great Hall](https://s3-us-west-2.amazonaws.com/pottercraft/Great+Hall+Crop.png)
 ## Overview
 
 As of version 2.2.3, Ollivanders2 supports houses and house points.  Houses, house members, and house points are saved in the /Ollivanders2 directory and will persist between restarts of your server.
