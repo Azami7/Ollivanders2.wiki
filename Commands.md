@@ -1,3 +1,4 @@
+![Hogwarts Staircase](https://s3-us-west-2.amazonaws.com/pottercraft/Grand+Staircase+Crop.png)
 ## Overview
 
 /Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin.
