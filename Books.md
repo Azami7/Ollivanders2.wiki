@@ -1,3 +1,4 @@
+![Hogwarts Library](https://s3-us-west-2.amazonaws.com/pottercraft/Hogwarts+Library+Crop.png)
 ## Overview
 
 As of version 2.2.5, Ollivanders2 has a new book system. Earlier versions of the plugin use the original books which are documented [on the Ollivanders page on bukkit.org](https://dev.bukkit.org/projects/ollivanders/pages/spell-books).
