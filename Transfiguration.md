@@ -1,3 +1,4 @@
+![Diagon Alley](https://s3-us-west-2.amazonaws.com/pottercraft/Diagon+Alley+Crop.png)
 ## Overview
 
 Transfiguration is a branch of magic that focuses on the alteration of the form or appearance of an object, via the alteration of the object's molecular structure.
