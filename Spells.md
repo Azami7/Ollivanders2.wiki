@@ -1,3 +1,4 @@
+![Hogwarts Castle](https://s3-us-west-2.amazonaws.com/pottercraft/Hogwarts+Castle+Crop.png)
 ## Overview
 
 Spells are cast by first speaking the spell incantation in normal chat with a wand in your hand. These spell incantations do not take capitalization into account. If you turn book learning off, you do not have to be taught the spell or have read a spellbook with the incantation in it to cast the spell. After speaking the incantation, left clicking with the wand still in your hand will cast the spell, which takes the form of a rapidly moving ball of particle effects. Hitting living entities requires aiming for their eyes.
