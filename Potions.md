@@ -1,3 +1,4 @@
+![Holding A Potion](https://s3-us-west-2.amazonaws.com/pottercraft/Potions+Crop.png)
 ## Overview
 
 Potions in Ollivanders2 work just as they do in the Harry Potter universe. Drinking a potion will alter the drinker in some way. These effects may be temporary or permanent. Brewing a potion poorly will have unexpected and possibly negative consequences for the drinker.
