@@ -1,3 +1,4 @@
+![Hogwarts Staircase](https://s3-us-west-2.amazonaws.com/pottercraft/Grand+Staircase+Crop.png)
 ## Overview
 
 The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2 directory in your server's directory.  
