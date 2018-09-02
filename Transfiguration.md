@@ -17,4 +17,4 @@ The animagus incantation, amato animo animato animagus, is the longest of any sp
 
 ## Lycanthropy
 
-If you are attacked by an angry wolf, you will become a werewolf.  Every full moon (a lunar cycle is 8 days in minecraft) you will transform into a werewolf.  There is no cure for lycanthropy, but the side effects can be treated by the wolfsbane potion.  The potion must be taken before every full moon to prevent yourself from turning.
+If you are attacked by an angry wolf, you will become a werewolf.  Every full moon (a lunar cycle is 8 days in minecraft) you will transform into a werewolf.  There is no cure for lycanthropy, but the side effects can be treated by the Wolfsbane Potion.  The potion must be taken before every full moon to prevent yourself from transforming.
