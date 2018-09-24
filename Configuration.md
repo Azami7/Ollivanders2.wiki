@@ -51,6 +51,12 @@ Sets whether player's spell experience will be logged in a book in the player's 
 
 Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
 
+## Death Exp Loss 
+
+    deathExpLoss: false
+
+When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that cause player death.
+
 # Houses and Years
 
 ## Houses
@@ -106,12 +112,6 @@ The object type to be user for broomsticks.
     witchDrop: false
 
 Set whether witches will drop a random wand on death. 
-
-# Death Exp Loss 
-
-    deathExpLoss: false
-
-When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that use player death.
 
 # Zones
 
