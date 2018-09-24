@@ -39,7 +39,19 @@ Every time a player reads a book, their experience for all spells and potions in
 
 Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
 
-# House Options
+## Spell Journal
+
+    spellJournal: true
+
+Sets whether player's spell experience will be logged in a book in the player's inventory called Spell Journal. Players can always see their experience by typing "/olli summary".
+
+## Hostile Mob Animagi
+
+    hostileMobAnimagi: false
+
+Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
+
+# Houses and Years
 
 ## Houses
 
@@ -69,60 +81,37 @@ Sets the color for player name tags and chat. By default, these will use the Hog
 
 Options are: WHITE, GRAY, RED, GOLD, YELLOW, GREEN, AQUA, BLUE, LIGHT_PURPLE, DARK_GRAY, DARK_RED, DARK_AQUA, DARK_BLUE, DARK_PURPLE
 
-# Witch Wand Drop
+## Years 
+
+    years: false
+
+Years can be used to track player's progress through their magical education. When enabled, years can affect what spells or potions can be used and how well a player can use them.
+
+# Magical Items
+
+## Floo Powder
+
+    flooPowder: REDSTONE
+
+The block type to be used for floo powder.
+
+## Broomsticks
+
+    broomstick: STICK
+
+The object type to be user for broomsticks.
+
+## Witch Wand Drop
 
     witchDrop: false
 
-Set whether witches will drop a random wand on death.
-
-# Divination
-
-    divination: true
-    divinationBlock: 20
-    divinationMaxDuration: 86400000
-    divinationMaxStartOffset: 604800000
-
-Whether divination is enabled on your server, the default divination block (GLASS), the max duration (in milliseconds) of a divination spell, and the max duration in the future it will be set (default is 7 days).
-
-Note: Divination may not be working at all.  This is part of the original Ollivanders plugin and we have had issues getting it to work on our servers.  
+Set whether witches will drop a random wand on death. 
 
 # Death Exp Loss 
 
     deathExpLoss: false
 
 When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that use player death.
-
-# Floo Powder
-
-    flooPowder: REDSTONE
-
-The block type to be used for floo powder.
-
-# Broomsticks
-
-    broomstick: STICK
-
-The object type to be user for broomsticks.
-
-# Houses 
-
-    houses: false
-
-Set whether Ollivanders2 houses are enabled.  
-
-**IMPORTANT:** Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
-
-# Spell Journal
-
-    spellJournal: true
-
-Sets whether player's spell experience will be logged in a book in the player's inventory called Spell Journal.
-
-# Hostile Mob Animagi
-
-    hostileMobAnimagi: false
-
-Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
 
 # Zones
 
