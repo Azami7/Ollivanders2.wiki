@@ -1,5 +1,5 @@
 ![Hogwarts Staircase](https://s3-us-west-2.amazonaws.com/pottercraft/Grand+Staircase+Crop.png)
-## Overview
+# Overview
 
 The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2 directory in your server's directory.  
 
@@ -9,27 +9,43 @@ _**Obligatory Warnings**_
 2. Read this wiki carefully before changing any value.
 3. When in doubt, use the default values.
 
-## Chat Options
+# Chat Options
 
-### chatDropoff
-
-The distance, in blocks, that other players will see spells cast in chat. This must be greater than 0.
+## chatDropoff
 
     chatDropoff: 15
 
-### chatColor
+The distance, in blocks, that other players will see spells cast in chat. This must be greater than 0.
 
-The color for all messages sent to players by Ollivanders2. See http://minecraft.tools/en/color-code.php
+## chatColor
 
     chatColor: 5
 
-## Witch Wand Drop
+The color for all messages sent to players by Ollivanders2. See http://minecraft.tools/en/color-code.php
+
+# Spell Casting Options
+
+## Book Learning 
+
+    bookLearning: true
+
+When this is set to true, players will only be able to use spells or potions they have learned by reading in a book. This is useful if you want to make your game play more like the HP books where wizards cannot cast a spell or brew a potion just because they have see it done by someone else.
+
+Every time a player reads a book, their experience for all spells and potions in that book increase by 1. This will increase spells up to 25 experience and potions up to 10 experience (or about 25% proficiency).
+
+## Non-Verbal Spell Casting
+
+    nonVerbalSpellCasting: false
+
+Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
+
+# Witch Wand Drop
 
     witchDrop: false
 
 Set whether witches will drop a random wand on death.
 
-## Divination
+# Divination
 
     divination: true
     divinationBlock: 20
@@ -40,33 +56,25 @@ Whether divination is enabled on your server, the default divination block (GLAS
 
 Note: Divination may not be working at all.  This is part of the original Ollivanders plugin and we have had issues getting it to work on our servers.  
 
-## Death Exp Loss 
+# Death Exp Loss 
 
     deathExpLoss: false
 
 When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that use player death.
 
-## Book Learning 
-
-    bookLearning: true
-
-When this is set to true, players will only be able to use spells they have learned by reading in a book.  This is useful if you want to make your game play more like the HP books where wizards cannot cast a spell just because they have see it cast by someone else.
-
-Every time a player reads a book, their spell experience for all spells in that book increase by 1 until the player's spell level is 25. 
-
-## Floo Powder
+# Floo Powder
 
     flooPowder: REDSTONE
 
 The block type to be used for floo powder.
 
-## Broomsticks
+# Broomsticks
 
     broomstick: STICK
 
 The object type to be user for broomsticks.
 
-## Houses 
+# Houses 
 
     houses: false
 
@@ -74,25 +82,19 @@ Set whether Ollivanders2 houses are enabled.
 
 **IMPORTANT:** Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
 
-## Spell Journal
+# Spell Journal
 
     spellJournal: true
 
 Sets whether player's spell experience will be logged in a book in the player's inventory called Spell Journal.
 
-## Non-Verbal Spell Casting
-
-    nonVerbalSpellCasting: true
-
-Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
-
-## Hostile Mob Animagi
+# Hostile Mob Animagi
 
     hostileMobAnimagi: false
 
 Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
 
-## Zones
+# Zones
 
 Zones can be used to protect your world from the effects of certain spells.  We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
 
@@ -112,7 +114,7 @@ First, choose if you want to list all the spells that are allowed, or the ones t
 
 **disallowed-spells** will create a blacklist of spells.  These spells will not work on your server but all spells not listed here will work.
 
-### World Zones
+## World Zones
 
     zones:
       default-world:
