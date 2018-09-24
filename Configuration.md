@@ -9,7 +9,7 @@ _**Obligatory Warnings**_
 2. Read this wiki carefully before changing any value.
 3. When in doubt, use the default values.
 
-# Chat Options
+# Chat
 
 ## chatDropoff
 
@@ -23,7 +23,7 @@ The distance, in blocks, that other players will see spells cast in chat. This m
 
 The color for all messages sent to players by Ollivanders2. See http://minecraft.tools/en/color-code.php
 
-# Spell Casting Options
+# Spell Casting
 
 ## Book Learning 
 
