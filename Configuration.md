@@ -39,7 +39,7 @@ Every time a player reads a book, their experience for all spells and potions in
 
 Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
 
-# Houses Options
+# House Options
 
 ## Houses
 
