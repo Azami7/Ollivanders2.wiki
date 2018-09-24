@@ -39,6 +39,36 @@ Every time a player reads a book, their experience for all spells and potions in
 
 Non-verbal spell casting allows users who have mastered a spell (100 or more casts) to cast mastered spells without needing to recite the incantation.
 
+# Houses Options
+
+## Houses
+
+    houses: false
+
+Set whether Ollivanders2 houses are enabled.  
+
+_**IMPORTANT:**_ Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
+
+## House Names
+
+    gryffindorName: "Gryffindor"
+    hufflepuffName: "Hufflepuff"
+    ravenclawName: "Ravenclaw"
+    slytherinName: "Slytherin"
+
+Sets the names of the 4 houses in the game. By default, the game will use the Hogwarts house names. You can override any house name by adding one or more of these values to the configuration.
+
+## House Colors
+
+    gryffindorColor: DARK_RED
+    hufflepuffColor: GOLD
+    ravenclawColor: BLUE
+    slytherinColor: DARK_GREEN
+
+Sets the color for player name tags and chat. By default, these will use the Hogwarts house colors. You can override any house color by adding one or more of these values to the configuration.
+
+Options are: WHITE, GRAY, RED, GOLD, YELLOW, GREEN, AQUA, BLUE, LIGHT_PURPLE, DARK_GRAY, DARK_RED, DARK_AQUA, DARK_BLUE, DARK_PURPLE
+
 # Witch Wand Drop
 
     witchDrop: false
