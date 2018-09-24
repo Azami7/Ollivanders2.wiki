@@ -3,13 +3,25 @@
 
 The Ollivanders2 configuration yml file can be found in the plugins/Ollivanders2 directory in your server's directory.  
 
-_**It is recommended you read carefully before changing the values.**_
+_**Obligatory Warnings**_
 
-## Spell Chat Dropoff
+1. Always make a backup of your server before changing the config. 
+2. Read this wiki carefully before changing any value.
+3. When in doubt, use the default values.
 
-    chatDropoff: 50
+## Chat Options
 
-The distance that other players will see spells cast in chat.
+### chatDropoff
+
+The distance, in blocks, that other players will see spells cast in chat. This must be greater than 0.
+
+    chatDropoff: 15
+
+### chatColor
+
+The color for all messages sent to players by Ollivanders2. See http://minecraft.tools/en/color-code.php
+
+    chatColor: 5
 
 ## Witch Wand Drop
 
