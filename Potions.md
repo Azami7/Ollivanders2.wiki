@@ -19,25 +19,37 @@ The server command for potions. Running this without arguments will display the 
 
      /ollivanders2 potions all
 
+Gives the server admin one of each potion. This may exceed inventory capacity.
+
 ## List
 
      /ollivanders2 potions list
+
+Lists all the potions available in the game.
 
 ## Potion Name
 
      /ollivanders2 potions <potion name>
 
+Gives the admin the potion with that name.
+
 ## Give
 
      /ollivanders2 potions give <player name> <potion>
+
+Gives the specified player the potion with that name.
 
 ## Ingredients List (2.2.8 and later)
 
      /ollivanders2 potions ingredients list
 
+Lists all available potions ingredients.
+
 ## Ingredients Name (2.2.8 and later)
 
      /ollivanders2 potions ingredients <ingredient name>
+
+Gives the admin the potion ingredient with that name.
 
 # Gameplay
 
@@ -47,13 +59,19 @@ Potions require specialized ingredients such as mandrake leaves or chizpurfle fa
 
 ### 2.2.8 Upgrade Notes
 
-If your server uses potions, the change from basic MC items to specialized potion ingredients may break/disrupt gameplay. All potions ingredients are accessible to the server admin using the ingredients commands above. Each server admin needs to decide how to make them available to players.
+If your server uses potions, the change from basic MC items to specialized potion ingredients may break/disrupt gameplay. 
+
+1. All potions ingredients are accessible to the server admin using the ingredients commands above. Each server admin needs to decide how to make them available to players.
+2. Potions books have been updated to show the ingredient names in the potions recipes. Older versions of the books will show the wrong ingredients and need to be replaced.
+3. Potion recipes have changed to match the canonical recipe from the HP universe.
 
 ## Learning Potions
 
 Like spells, potions can be learned by reading the correct book. Potions books will explain the effects of a potion and the recipe for how to create the potion. 
 
 ## Brewing
+
+Brewing a potion successfully requires careful reading and instruction following, as well as time and practice. The harder the potion, the more practice and experience it will take to consistently brew correctly.
 
 All potion brewing requires:
 * A cauldron
@@ -75,4 +93,3 @@ Your potion will be placed in to your bottle. Be careful, using the wrong ingred
 # Notes
 
 Every potion is contained in at least one book. Unlike the HP universe, potions brew instantly (at least for now).
-
