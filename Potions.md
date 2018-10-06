@@ -1,31 +1,53 @@
 ![Holding A Potion](https://s3-us-west-2.amazonaws.com/pottercraft/Potions+Crop.png)
-## Overview
+# Overview
 
 Potions in Ollivanders2 work just as they do in the Harry Potter universe. Drinking a potion will alter the drinker in some way. These effects may be temporary or permanent. Brewing a potion poorly will have unexpected and possibly negative consequences for the drinker.
 
-## Config
+# Config
 
 There are currently no plugin configurations for potions.
 
-## Command
+# Command
 
-The main potions command is "potions".
+     /ollivanders2 potions
 
-Get one of each potion:
+The server command for potions. Running this without arguments will display the usage message.
 
-    /ollivanders2 potions
+# Sub-Commands
 
-## Sub-Commands
+## All
 
-There are no sub-commands for potions.
+     /ollivanders2 potions all
 
-## Gameplay
+## List
 
-### Learning Potions
+     /ollivanders2 potions list
+
+## Potion Name
+
+     /ollivanders2 potions <potion name>
+
+## Give
+
+     /ollivanders2 potions give <player name> <potion>
+
+## Ingredients List
+
+     /ollivanders2 potions ingredients list
+
+## Ingredients Name
+
+     /ollivanders2 potions ingredients <ingredient name>
+
+# Gameplay
+
+## Ingredients
+
+## Learning Potions
 
 Like spells, potions can be learned by reading the correct book. Potions books will explain the effects of a potion and the recipe for how to create the potion. 
 
-### Brewing
+## Brewing
 
 All potion brewing requires:
 * A cauldron
@@ -44,7 +66,7 @@ Steps for brewing a potion:
 
 Your potion will be placed in to your bottle. Be careful, using the wrong ingredients or the wrong amount will brew a potion, however the results may be unexpected.
 
-## Notes
+# Notes
 
 Every potion is contained in at least one book. Book learning is not currently enabled for potions. Unlike the HP universe, potions brew instantly (at least for now).
 
