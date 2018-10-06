@@ -31,17 +31,23 @@ The server command for potions. Running this without arguments will display the 
 
      /ollivanders2 potions give <player name> <potion>
 
-## Ingredients List
+## Ingredients List (2.2.8 and later)
 
      /ollivanders2 potions ingredients list
 
-## Ingredients Name
+## Ingredients Name (2.2.8 and later)
 
      /ollivanders2 potions ingredients <ingredient name>
 
 # Gameplay
 
-## Ingredients
+## Ingredients (2.2.8 and later)
+
+Potions require specialized ingredients such as mandrake leaves or chizpurfle fangs to brew successfully. These ingredients are based on default Minecraft items. Using the default item the ingredient is derived from will brew something, but it will not be the right potion.
+
+### 2.2.8 Upgrade Notes
+
+If your server uses potions, the change from basic MC items to specialized potion ingredients may break/disrupt gameplay. All potions ingredients are accessible to the server admin using the ingredients commands above. Each server admin needs to decide how to make them available to players.
 
 ## Learning Potions
 
@@ -68,5 +74,5 @@ Your potion will be placed in to your bottle. Be careful, using the wrong ingred
 
 # Notes
 
-Every potion is contained in at least one book. Book learning is not currently enabled for potions. Unlike the HP universe, potions brew instantly (at least for now).
+Every potion is contained in at least one book. Unlike the HP universe, potions brew instantly (at least for now).
 
