@@ -39,13 +39,11 @@ Gives the admin the potion with that name.
 
 Gives the specified player the potion with that name.
 
-## Ingredients List (2.2.8 and later)
+## Ingredients (2.2.8 and later)
 
      /ollivanders2 potions ingredients list
 
 Lists all available potions ingredients.
-
-## Ingredients Name (2.2.8 and later)
 
      /ollivanders2 potions ingredients <ingredient name>
 
