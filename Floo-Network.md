@@ -5,7 +5,7 @@ The Floo Network can be used to travel to fireplaces across the server. To use t
 
 ## Floo Powder
 
-To create Floo Powder, you must burn an ender pearl in a furnace. This gives you 9 Floo Powder.
+To create Floo Powder, you must burn an ender pearl in a furnace. This gives you 8 Floo Powder.
 
 ## Connecting a Fireplace
 
