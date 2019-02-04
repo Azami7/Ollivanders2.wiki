@@ -1,3 +1,4 @@
+![Hogwarts Library](https://s3-us-west-2.amazonaws.com/pottercraft/Hogwarts+Library+Crop.png)
 # Overview
 
 Ollivanders2 supports school years (1-7). When years are enabled, the game can enforce rules such as adjusting how successful a player will be at casting advanced magic or brewing advanced potions. Years can also be used by game owners to build more rich gameplay related to a player's progression in school.
