@@ -7,18 +7,20 @@ Ollivanders2 is currently in use on pottercraft.net.
 
 ## Features
 
-* 140+ spells cast with incantations
+* 180+ spells
 * Wandmaking and wandlore
-* Spellbooks that let you pass on your knowledge and power
-* Cat or owl post to let you send messages and items to your friends
-* Configuration that allows you to turn the plugin on or off for your world or regions
-* Vanishing Cabinets
-* Floo Powder and Floo Network
+* Spellbooks
+* Brooms
+* Cat/owl post
+* Vanishing cabinets
+* Floo powder and floo network
 * Apparition
-* Deathly Hallows
+* Deathly hallows
 * Potions
 * Lycanthropy
-* Chat Dropoff
+* Divination
+* School houses and years
+* Configuration that allows you to turn the plugin on or off for your world or regions
 
 ## Current Version 2.2.8
 
