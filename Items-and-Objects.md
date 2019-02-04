@@ -1,7 +1,7 @@
 ![Grimmauld Place](https://s3-us-west-2.amazonaws.com/pottercraft/Grimmauld+Place+Crop.png)
 ## Overview
 
-There are many magical objects in the Ollivanders2 plugin.  
+There are many magical items and objects in the Ollivanders2 plugin.  
 
 ## Wands
 
@@ -59,3 +59,11 @@ To create a portkey, cast the portkey creation spell and say the X, Y, Z coordin
 ## Invisibility Cloak
 
 When worn, the invisibility cloak will make you totally invisible.  Other players will not be able to see you and your name will not show up when they press tab or use the /list command.  Creatures can't see you either and will be unable to target you.
+
+## Potion Ingredients
+
+See [Potions Ingredients](https://github.com/Azami7/Ollivanders2/wiki/Potions#ingredients-228-and-later-1)
+
+## Divination Items
+
+See [Divination Items](https://github.com/Azami7/Ollivanders2/wiki/Divination#items) 
