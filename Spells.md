@@ -1,5 +1,5 @@
 ![Hogwarts Castle](https://s3-us-west-2.amazonaws.com/pottercraft/Hogwarts+Castle+Crop.png)
-## Overview
+# Overview
 
 Spells are cast by first speaking the spell incantation in normal chat with a wand in your hand. These spell incantations do not take capitalization into account. If you turn book learning off, you do not have to be taught the spell or have read a spellbook with the incantation in it to cast the spell. After speaking the incantation, left clicking with the wand still in your hand will cast the spell, which takes the form of a rapidly moving ball of particle effects. Hitting living entities requires aiming for their eyes.
 
@@ -11,6 +11,6 @@ Most spells will fire off a spell projectile, which moves forward along the play
 
 Certain spells will spawn a stationary spell object. These objects have a radius of effect. Shield spells are an example of this type of behavior.
 
-## Apparition
+# Apparition
 
 Apparition is one of the fastest ways to get around.  To apparate to a location simply say “apparate x y z” where x, y, z is the coordinates of your intended destination.  The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.  Alternatively, you can apparate to the location of your cursor by just saying “apparate”.  If there are entities near you when you apparate, they will be taken with you by side-along apparition.
