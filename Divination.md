@@ -3,7 +3,7 @@
 
 Divination is the branch of magic that involves prediction of the future. Views on the accuracy of Divination techniques is a matter of considerable debate. Even those who argue that Divination techniques can be mastered agree that only a select few wizards possess the necessary Inner Eye and only a handful in a generation will ever be considered true seers.
 
-In Ollivanders, mastering Divination will take considerable time and practice. Once mastered, Divination is an extremely powerful magic capable of causing both positive and negative effects on fellow players. Each method of Divination has a different level of maximum accuracy, the higher this is, the harder that type of Divination is to master or to cast often.
+In Ollivanders, Divination results in a prophecy which will come true based on the diviners skill and the type of Divination used. Mastering Divination will take considerable time and practice. Once mastered, Divination is an extremely powerful magic capable of causing both positive and negative effects on fellow players. Each method of Divination has a different level of maximum accuracy, the higher this is, the harder that type of Divination is to master or to cast often.
 
 # Types of Divination
 
