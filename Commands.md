@@ -5,11 +5,11 @@
 # Commands
 
 * wands - gives a complete set of wands
-* books - list and get magical books
-* items - gives the specified item
-* floo - gives floo powder
+* books - list and get magical books, see [[Books]]
+* items - gives the specified item, see [[Items and Objects]]
+* floo - gives floo powder, see [[Floo Network]]
 * house - view and manage houses and house points, see [[Houses]]
-* year - list and set player school year, see 
+* year - list and set player school year, see [[Years]]
 * potions - list and get potions and ingredients, see [[Potions]]
 * debug - toggles debug mode
 * summary - show the summary for your player, this command can be run by anyone
