@@ -119,6 +119,12 @@ The object type to be user for broomsticks.
 
 Set whether witches will drop a random wand on death. 
 
+## Divination
+
+    divinationMaxDays: 4
+
+Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
+
 # Zones
 
 Zones can be used to protect your world from the effects of certain spells.  We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
