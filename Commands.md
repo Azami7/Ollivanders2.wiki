@@ -1,15 +1,19 @@
 ![Hogwarts Staircase](https://s3-us-west-2.amazonaws.com/pottercraft/Grand+Staircase+Crop.png)
-## Overview
+# Overview
 
-/Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin.
-
-## Subcommands
+/Ollivanders2 or /Olli is the primary command for the Ollivanders2 plugin. 
+# Commands
 
 * wands - gives a complete set of wands
-* books - gives a complete set of spell books
-* items - gives a complete set of items
+* books - list and get magical books
+* items - gives the specified item
+* floo - gives floo powder
 * house - view and manage houses and house points, see [[Houses]]
+* year - list and set player school year, see 
+* potions - list and get potions and ingredients, see [[Potions]]
 * debug - toggles debug mode
+* summary - show the summary for your player, this command can be run by anyone
+* help - get command help
 * reload - reload plugin configs
 
-All Ollivanders2 commands are Op-only.
+All Ollivanders2 commands are Op-only, except summary.
