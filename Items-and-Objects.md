@@ -1,13 +1,39 @@
 ![Grimmauld Place](https://s3-us-west-2.amazonaws.com/pottercraft/Grimmauld+Place+Crop.png)
-## Overview
+# Overview
 
-There are many magical items and objects in the Ollivanders2 plugin.  
+There are many magical items and objects in the Ollivanders2 plugin. 
+
+# Config
+
+There is no global configuration for items. See each item type for configuration options.
+
+# Command
+
+     /ollivanders2 item <item name>
+
+Gives the admin the named item. This command does not work for wands or magical objects. Use the /ollivanders2 wands command for wands. Magical objects must be constructed in the game.
+
+# Types of Items
 
 ## Wands
 
 The creation of wands is a highly guarded secret, the information on which is stored in *The Secrets of Wandlore*. The wands in this plugin are represented by sticks with special lore. There are 16 different types of wands using 4 woods and 4 cores. Each player has a destined wand type. You can see if a wand is your destined type by right clicking while holding it. If it is your destined type, then you will hear the level-up sound and a particle effect will play. Casting spells using a wand not of your destined type will half the effectiveness of the spell.
 
 The first time you cast a spell with a wand, the wand will ally itself to you. This can only be changed by losing your wand to a disarming spell.
+
+## Invisibility Cloak
+
+When worn, the invisibility cloak will make you totally invisible.  Other players will not be able to see you and your name will not show up when they press tab or use the /list command.  Creatures can't see you either and will be unable to target you.
+
+## Potion Ingredients
+
+See [Potions Ingredients](https://github.com/Azami7/Ollivanders2/wiki/Potions#ingredients-228-and-later-1)
+
+## Divination Items
+
+See [Divination Items](https://github.com/Azami7/Ollivanders2/wiki/Divination#items) 
+
+# Types of Objects
 
 ## Brooms
 
@@ -55,15 +81,3 @@ Once the two cabinets have been built, you can cast the vanishing cabinet repair
 [Portkeys](http://harrypotter.wikia.com/wiki/Portkey) are a magical form of transportation which allows an inanimate object to be enchanted such that, when touched, it will bring the person to a specific location.
 
 To create a portkey, cast the portkey creation spell and say the X, Y, Z coordinates of the location you want the portkey to teleport people to.  When this object is picked up, the holder and the entities around them will be transported to the destination.
-
-## Invisibility Cloak
-
-When worn, the invisibility cloak will make you totally invisible.  Other players will not be able to see you and your name will not show up when they press tab or use the /list command.  Creatures can't see you either and will be unable to target you.
-
-## Potion Ingredients
-
-See [Potions Ingredients](https://github.com/Azami7/Ollivanders2/wiki/Potions#ingredients-228-and-later-1)
-
-## Divination Items
-
-See [Divination Items](https://github.com/Azami7/Ollivanders2/wiki/Divination#items) 
