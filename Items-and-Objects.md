@@ -11,7 +11,9 @@ There is no global configuration for items. See each item type for configuration
 
      /ollivanders2 item <item name>
 
-Gives the admin the named item. This command does not work for wands or magical objects. Use the /ollivanders2 wands command for wands. Magical objects must be constructed in the game.
+Gives the admin the named item. This command does not work for wands or floo powder. Use the /ollivanders2 wands command for wands. Use the /ollivanders floo command for floo powder.
+
+Magical objects must be constructed in the game.
 
 # Types of Items
 
@@ -34,6 +36,10 @@ See [Potions Ingredients](https://github.com/Azami7/Ollivanders2/wiki/Potions#in
 See [Divination Items](https://github.com/Azami7/Ollivanders2/wiki/Divination#items) 
 
 # Types of Objects
+
+## Floo Powder
+
+
 
 ## Brooms
 
