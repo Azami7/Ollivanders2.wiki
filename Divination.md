@@ -17,7 +17,7 @@ In Ollivanders, mastering Divination will take considerable time and practice. O
 
 Some forms of Divination require special items. In some cases, the item held is consumed in the Divination process, such as tea leaves in Tasseomancy. In others, the player can reuse the item indefinitely, such as tarot cards in Cartomancy.
 
-###Divination Types That Require Items:
+## Divination Types That Require Items:
 
 Cartomancy - player must hold either tarot cards or playing cards
 Crystal-Gazing - player must be facing a crystal ball (glass block)
