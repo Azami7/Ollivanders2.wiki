@@ -63,6 +63,12 @@ Allows players to become hostile mob types, such as spider or creeper, as their 
 
 When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that cause player death.
 
+## Divination
+
+    divinationMaxDays: 4
+
+Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
+
 # Houses and Years
 
 ## Houses
@@ -118,12 +124,6 @@ The object type to be user for broomsticks.
     witchDrop: false
 
 Set whether witches will drop a random wand on death. 
-
-## Divination
-
-    divinationMaxDays: 4
-
-Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
 
 # Zones
 
