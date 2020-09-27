@@ -177,6 +177,7 @@ Define the area using the x y z coordinates of two diagonal corners of the cuboi
 
 ## Debug mode
 Turns on debug output in your logs. This can also be toggled on and off in game by using the command /olli debug
+
      debug: false
 
 ## Override MC version check
