@@ -172,3 +172,15 @@ You can set spell whitelists and blacklists in specific cuboid areas.
     area: 0 0 0 50 25 100
 
 Define the area using the x y z coordinates of two diagonal corners of the cuboid.  
+
+# Experimental and Debug options
+
+## Debug mode
+Turns on debug output in your logs. This can also be toggled on and off in game by using the command /olli debug
+     debug: false
+
+## Override MC version check
+Override version checks. This will force the plugin to load regardless of MC api version.
+**IMPORTANT**: Backup your plugins/Ollivanders2 directory before enabling this option - running unsupported versions may corrupt plugin data.
+
+     overrideVersionCheck: false
