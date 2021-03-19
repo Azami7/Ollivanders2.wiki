@@ -22,7 +22,7 @@ Ollivanders2 is currently in use on pottercraft.net.
 * School houses and years
 * Configuration that allows you to turn the plugin on or off for your world or regions
 
-# Current Version 2.2.9
+# Current Version 2.6
 
 Click [here](https://www.spigotmc.org/resources/ollivanders2.38992) to download the current version plugin from Spigot.
 
