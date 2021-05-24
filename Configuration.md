@@ -131,17 +131,19 @@ Zones can be used to protect your world from the effects of certain spells.  We 
 
 By default, all spells are allowed on the server.
 
-First, choose if you want to list all the spells that are allowed, or the ones that are not.  Usually you want to go with whichever list is shortest.  You do not need to set both.
+First, choose if you want to list all the spells that are allowed, or the ones that are not.  Usually you want to go with whichever list is shortest. You do not need to set both.
 
     allowed-spells:
       - INFORMOUS
-      - APPARATE  
+      - APPARATE
+      - POINT_ME
 
 **allowed-spells** will create a whitelist of spells.  Only spells listed here will allowed on your server and spells not listed here will not work.
 
     disallowed-spells:
       - CRUCIO
-      - INCENDIO    
+      - INCENDIO
+      - AVADA_KADAVRA    
 
 **disallowed-spells** will create a blacklist of spells.  These spells will not work on your server but all spells not listed here will work.
 
