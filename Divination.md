@@ -8,7 +8,7 @@ In Ollivanders, Divination results in a prophecy which will come true based on t
 # Types of Divination
 
 * [Astrology](https://harrypotter.fandom.com/wiki/Astrology) - reading the position of astronomical bodies
-* [https://harrypotter.fandom.com/wiki/Cartomancy](Cartomancy) - card reading
+* [Cartomancy](https://harrypotter.fandom.com/wiki/Cartomancy) - card reading
 * [Crystal-Gazing](https://harrypotter.fandom.com/wiki/Crystal-gazing) - seeing through a crystal ball (glass block)
 * [Ovomancy](https://harrypotter.fandom.com/wiki/Ovomancy) - reading the pattern of cooked egg whites and yolks
 * [Tasseomancy](https://harrypotter.fandom.com/wiki/Tessomancy) - reading the pattern of tea leaf dregs
