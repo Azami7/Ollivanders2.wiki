@@ -1,8 +1,21 @@
 ![Diagon Alley](https://s3-us-west-2.amazonaws.com/pottercraft/Diagon+Alley+Crop.png)
 ## Overview
-Like the owl post in the Harry Potter series, parrots can now be used in minecraft to send an item to another player. In order to utilize this, your recipient must be online and in the same world as you. Find a tamed parrot and lay an item at its feet. Then, say “deliver to PlayerName”, where PlayerName is replaced with the recipient’s name, which *is* case sensitive. If the delivery was successful, the parrot will disappear. If you are too far away from the parrot, the delivery may be unsuccessful.
+Like the owl post in the Harry Potter series, parrots can be used as owls to send an item to another player. 
 
-If you receive a something, be sure to right click to un-sit the parrot, so that it can return to its owner.
+## How To Send Owl Post
 
-## Notes
-Servers running version 1.11 and earlier are able to use cats in place of parrots.
+**1. Find an "owl" (parrot)**   
+Find any parrot in the game and stand within 5 blocks of it.
+
+**2. Hold the item**   
+Hold the item you want to deliver in your primary hand. Be really sure you are holding the correct item because you cannot get it back once the owl takes it.
+
+**3. Say "deliver to <player name>"**    
+The player must either be currently online or be offlife and have played on this server before with the Ollivanders plugin installed (it "remembers" them). 
+Example: "Deliver to Azami7"
+
+If it worked, you will see the owl leave with your item. If not, you will get a message letting you know the delivery could not be completed.
+
+## Important Notes
+
+* The delivery queue does not yet persist restarts. This means any pending deliveries will be lost if the server is restarted.
