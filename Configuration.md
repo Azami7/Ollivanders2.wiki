@@ -61,13 +61,25 @@ Allows players to become hostile mob types, such as spider or creeper, as their 
 
     deathExpLoss: false
 
-When this is set to true, players will lose their spell experience on death.  It is not recommended to set this to true if you server uses minigames, arenas, or other plugins that cause player death.
+When this is set to true, players will lose their spell experience on death.  Setting this to true is not recommended if you server uses minigames, arenas, or other plugins that cause player death.
 
 ## Divination
 
     divinationMaxDays: 4
 
 Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
+
+## Apparate Locations
+
+    apparateLocations: false
+
+When this is set to true, players will apparate by location name, not by coordinates. It is recommended to set this to true if you do not want players teleporting to random locations on your server.
+
+## Max Spell Level
+
+    maxSpellLevel: false
+
+When this is set to true, all players will be able to use all spells at maximum strength and book learning (see above) will not be enforced. This setting does not affect allowed/disallowed spells set in zone config (see below). 
 
 # Houses and Years
 
