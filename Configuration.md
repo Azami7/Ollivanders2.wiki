@@ -137,55 +137,37 @@ The object type to be user for broomsticks.
 
 Set whether witches will drop a random wand on death. 
 
+# Save Config
+
+## Hourly Backup
+
+    hourlyBackup: true
+
+When this is enabled, the server will save all plugin data once an hour. This is recommended to be turned on to minimize data loss in the case of a server crash.
+
+## Archive Previous Backup
+
+    archivePreviousBackup: true
+
+When enabled, the server will move the last backup to the ```/plugins/Ollivanders2/archive``` directory before saving. It is recommended this be turned on to prevent data loss in the case of plugin data corruption.
+
 # Zones
 
-Zones can be used to protect your world from the effects of certain spells.  We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
+By default, all spells are allowed on the server. Zones can be used to protect your world from the effects of certain spells. We recommend you use [WorldGuard](https://dev.bukkit.org/projects/worldguard) if your server is public, but even without it, you can limit certain spells if needed.
 
-By default, all spells are allowed on the server.
+## Allow versus Disallow
 
-First, choose if you want to list all the spells that are allowed, or the ones that are not.  Usually you want to go with whichever list is shortest. You do not need to set both.
+Allow lists guarantee a spell can be used either globally or within a defined region. The allow list must contain every spell you want to allow. Any spell not on the list will be implicitly not allowed. Allow lists take precedence over disallow lists.
 
-    allowed-spells:
-      - INFORMOUS
-      - APPARATE
-      - POINT_ME
+Disallow lists guarantee a spell cannot be used either globally or within a defined region. The disallow list must contain every spell you want to disallow. Any spell not on the list will be implicitly allowed. Disallow lists are disabled when an allow list for the same zone exists.
 
-**allowed-spells** will create a whitelist of spells.  Only spells listed here will allowed on your server and spells not listed here will not work.
+### Which do I use?
 
-    disallowed-spells:
-      - CRUCIO
-      - INCENDIO
-      - AVADA_KADAVRA    
+For any zone, choose either an allow or disallow list. Setting both will have no impact, only one or the other will be used. In general, pick the one that will be the least number of spells. For example, if you only want to prevent players damaging each other in a zone, set up a disallow list and include spells like AVADA_KEDAVRA, CRUCIO, and OBLIVIATE
 
-**disallowed-spells** will create a blacklist of spells.  These spells will not work on your server but all spells not listed here will work.
+## Global Allow and Disallow 
 
-## World Zones
 
-    zones:
-      default-world:
-        type: World
-        world: world
-        allowed-spells:
-          - 
-        disallowed-spells:
-          -
-
-You can set the spell whitelist or blacklist by world to affect the entire world.
-
-      default-cuboid:
-        type: Cuboid
-        world: world
-        area: 0 0 0 0 0 0
-        allowed-spells:
-          - 
-        disallowed-spells:
-          - 
-
-You can set spell whitelists and blacklists in specific cuboid areas.
-
-    area: 0 0 0 50 25 100
-
-Define the area using the x y z coordinates of two diagonal corners of the cuboid.  
 
 # Experimental and Debug options
 
