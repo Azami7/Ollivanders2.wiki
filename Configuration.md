@@ -165,9 +165,57 @@ Disallow lists guarantee a spell cannot be used either globally or within a defi
 
 For any zone, choose either an allow or disallow list. Setting both will have no impact, only one or the other will be used. In general, pick the one that will be the least number of spells. For example, if you only want to prevent players damaging each other in a zone, set up a disallow list and include spells like AVADA_KEDAVRA, CRUCIO, and OBLIVIATE
 
+### How to write spell names
+
+Single word spells like LUMOS or NOX can be written as is. For spells which are multiple words, replace spaces with "_". For example, MUCAS_AD_NAUSEAM.
+
 ## Global Allow and Disallow 
 
+    global:
+      allowed-spells:
+        - 
+      disallowed-spells:
+        - AVADA_KEDAVRA
 
+For the global zone, you can set an allow or disallow list. The global zone has the highest priority.
+
+## Worlds
+
+    example-world:
+      type: World
+      world: nether
+      allowed-spells:
+        -
+      disallowed-spells:
+        - APPARATE
+
+You can enable and disable spells by world. World-level zones have second-highest priority after global settings.
+
+## WorldGuard zones
+
+    example-wg-region:
+      type: World_Guard
+      allowed-spells:
+        - LUMOS
+        - NOX
+        - INFORMOUS
+      disallowed-spells:
+        - 
+
+You can use WorldGuard regions as zones where the name of the zone is the name of the region. In the example code above, replace "example-wg-region" with the name of your WorldGuard region. WorldGuard zones have the next highest priority after World zones.
+
+## Cuboid
+
+    example-cuboid:
+      type: Cuboid
+      world: world
+      area: 100 0 300 400 100 700
+      allowed-spells:
+        -
+      disallowed-spells:
+        - VOLATUS
+
+You can specify arbitrary rectangular areas, called Cuboids. To specify a Cuboid region, you need to define the "area" value with the coordinates of two opposite corners of the Cuboid. Cuboids have the lowest priority.
 
 # Experimental and Debug options
 
