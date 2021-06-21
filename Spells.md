@@ -19,9 +19,13 @@ Apparition is one of the fastest ways to get around. If there are entities near 
 
 By default, the apparate spell takes coordinates in form "apparate x y z" where x, y, z is the coordinates of your intended destination. The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.
 
+Apparating by coordinate has one main advantage in that it allows players to move anyplace in the world.
+
 ## Apparating by location name
 
-When ```aparateLocations = true``` is set in your plugin config, apparating is done by named locations in form "apparate hogsmeade". Location names are set by the game admin via the /ollivanders apparateLoc command.
+When ```aparateLocations = true``` is set in your plugin config, apparating is done by named locations in form "apparate hogsmeade". Location names are set by the game admin via the /ollivanders apparateLoc command. When apparateLocations is enabled, players cannot appararte by coordinates.
+
+Apparating by location name has two advantages. First, it is easier for players since they won't need to write down or memorize coordinates to locations. Second, it gives server admins the ability to control where players can apparate to rather than allowing players to choose any arbitrary coordinates.
 
 ### Adding locations
 
