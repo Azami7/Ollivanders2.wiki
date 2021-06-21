@@ -13,4 +13,42 @@ Certain spells will spawn a stationary spell object. These objects have a radius
 
 # Apparition 
 
-Apparition is one of the fastest ways to get around.  To apparate to a location simply say “apparate x y z” where x, y, z is the coordinates of your intended destination.  The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.  Alternatively, you can apparate to the location of your cursor by just saying “apparate”.  If there are entities near you when you apparate, they will be taken with you by side-along apparition.
+Apparition is one of the fastest ways to get around. If there are entities near you when you apparate, they will be taken with you by side-along apparition.
+
+## Apparating by coordinate
+
+By default, the apparate spell takes coordinates in form "apparate x y z" where x, y, z is the coordinates of your intended destination. The accuracy of your apparition is determined by how far you’re trying to go and your experience with the spell, so be careful when you’re first starting out.
+
+## Apparating by location name
+
+When ```aparateLocations = true``` is set in your plugin config, apparating is done by named locations in form "apparate hogsmeade". Location names are set by the game admin via the /ollivanders apparateLoc command.
+
+### Adding locations
+
+/ollivanders apparareLoc add <location name> x y z
+
+Example: /ollivanders apparateLoc add hogsmeade 100 75 450
+
+**Important Notes:**
+
+* Location name must be a single word. You can use hypens or underscores to make multi-word locations such as "kings-cross".
+
+### Updating a location
+
+/ollivanders apparateLoc update hogsmeade 110 75 450
+
+You can use the update command to update the coordinates of an existing location. This cannot be used to update the name. To change the name, you will need to remove the location and add a new one.
+
+### Removing locations
+
+/ollivanders apparareLoc remove <location name>
+
+### Listing all apparate locations
+
+/ollivanders apparareLoc list
+
+This will list all the apparate locations and their coordinates.
+
+## Apparating by line-of-sight  
+
+You can apparate across spaces within line-of-sight up to 160 blocks away by simply saying "apparate" and looking to the place you want to move to. 
