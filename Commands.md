@@ -11,6 +11,7 @@
 * house - view and manage houses and house points, see [[Houses]]
 * year - list and set player school year, see [[Years]]
 * potions - list and get potions and ingredients, see [[Potions]]
+* apparateLoc - manage apparition locations
 * debug - toggles debug mode
 * summary - show the summary for your player, this command can be run by anyone
 * help - get command help
