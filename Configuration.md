@@ -230,3 +230,17 @@ Override version checks. This will force the plugin to load regardless of MC api
 **IMPORTANT**: Backup your plugins/Ollivanders2 directory before enabling this option - running unsupported versions may corrupt plugin data.
 
      overrideVersionCheck: false
+
+# Permission
+
+Permissions can be give users access to Ollivanders2 commands. 
+
+## Setting permisions
+
+Permissions are set via commands on your server. We recommend using a permissions manager such as [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) for managing permissions.
+
+If you are new to plugin permissions, [read this tutorial before starting](https://bukkit.fandom.com/wiki/Plugin_Tutorial_(Eclipse)#Permissions).
+
+    Ollivanders2.admin
+
+The only permissions level supported is admin. Granting permissions will give users a lot of power, so be careful who you give access.
