@@ -25,7 +25,29 @@ The creation of wands is a highly guarded secret, the information on which is st
 
 The first time you cast a spell with a wand, the wand will ally itself to you. This can only be changed by losing your wand to a disarming spell.
 
+### Creating Wands
+
+#### Base wand
+
+You can get a base wand either by getting it via command from the Items manager:
+
+     /ollivanders2 item wand
+
+Or by casting the spell Frange Linea at a stick.
+
+#### Adding the core
+
+A wand only works when the base wand is imbued with a magical core. This is done by placing the base wand and core material next to each other and casting the Ligatis Cor spell.
+
+Default core materials:
+- Spider Eye
+- Gunpowder
+- Rotten Flesh
+- Bone
+
 ## Invisibility Cloak
+
+     /ollivanders2 item cloak
 
 When worn, the invisibility cloak will make you totally invisible.  Other players will not be able to see you and your name will not show up when they press tab or use the /list command.  Creatures can't see you either and will be unable to target you.
 
@@ -37,23 +59,37 @@ See [Potions Ingredients](https://github.com/Azami7/Ollivanders2/wiki/Potions#in
 
 See [Divination Items](https://github.com/Azami7/Ollivanders2/wiki/Divination#items) 
 
-# Types of Objects
-
 ## Floo Powder
 
+     /ollivanders2 item floo
 
+Floo powder is needed for using the floo network.
 
 ## Brooms
 
 One of the most popular forms of transportation for wizards, especially underage wizards, is by [broomstick](http://harrypotter.wikia.com/wiki/Broomstick).
 
-A broomstick is made by creating a broomstick and then enchanting it to fly.  
+A broomstick is made by creating or obtaining a base broomstick and then enchanting it to fly.  
 
-Broomstick recipe:
+### Creating a broomstick
+
+#### Base broom
+
+You can obtain a base broom with the Item manager
+
+     /ollivanders2 item wand
+
+Or you can create one using the broomstick recipe:
 
 ![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick_recipe.png)
 
-Once you have crafted the broomstick, you can enchant it to fly with the right spell.
+#### Enchanting a broom
+
+The Volatus spell cast at a base broomstick will enchant it to fly.
+
+# Types of Objects
+
+Objects are complex, in-game, constructions that you can create.
 
 ## Vanishing Cabinets
 
