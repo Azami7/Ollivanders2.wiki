@@ -17,6 +17,8 @@ Magical objects must be constructed in the game.
 
 # Types of Items
 
+     /ollivanders2 item list
+
 ## Wands
 
 The creation of wands is a highly guarded secret, the information on which is stored in *The Secrets of Wandlore*. The wands in this plugin are represented by sticks with special lore. There are 16 different types of wands using 4 woods and 4 cores. Each player has a destined wand type. You can see if a wand is your destined type by right clicking while holding it. If it is your destined type, then you will hear the level-up sound and a particle effect will play. Casting spells using a wand not of your destined type will half the effectiveness of the spell.
