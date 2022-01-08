@@ -9,6 +9,12 @@ _**Obligatory Warnings**_
 2. Read this wiki carefully before changing any value.
 3. When in doubt, use the default values.
 
+# Default Config File
+
+The default config file will be written by the plugin at the first disable (usually when the server is turned off). 
+
+You can also [download the default config here](https://pottercraft.s3.us-west-2.amazonaws.com/Ollivanders2/config.yml ).
+
 # Chat
 
 ## Chat Dropoff
