@@ -63,17 +63,17 @@ Sets whether player's spell experience will be logged in a book in the player's 
 
 Allows players to become hostile mob types, such as spider or creeper, as their animagus form.
 
+## Animagus Transformation Rules
+
+    useStrictAnimagusConditions: true
+
+Should the plugin follow HP canon rules about the time/weather conditions for becoming an animagus.
+
 ## Death Exp Loss 
 
     deathExpLoss: false
 
 When this is set to true, players will lose their spell experience on death.  Setting this to true is not recommended if you server uses minigames, arenas, or other plugins that cause player death.
-
-## Divination
-
-    divinationMaxDays: 4
-
-Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
 
 ## Apparate Locations
 
@@ -87,6 +87,24 @@ When this is set to true, players will apparate by location name, not by coordin
 
 When this is set to true, all players will be able to use all spells at maximum strength and book learning (see above) will not be enforced. This setting does not affect allowed/disallowed spells set in zone config (see below). 
 
+## Max Apparate Distance
+
+    maxApparateDistance: 10000
+
+The maximum distance a player can apparate at a time. Higher numbers can crash your server.
+
+## Lycanthropy
+
+    enableLycanthropy: true
+
+When enabled, if a player is attacked by an angry wolf, there is a chance they will become a werewolf.
+
+## Fast Spells
+
+    fastSpells: false
+
+This increases the speed spell projectiles are created. Set to false by default as this can cause performance issues for less powerful servers.
+
 # Houses and Years
 
 ## Houses
@@ -95,7 +113,7 @@ When this is set to true, all players will be able to use all spells at maximum 
 
 Set whether Ollivanders2 houses are enabled.  
 
-_**IMPORTANT:**_ Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives.  You should not enable houses if your server uses the main scoreboard for other purposes.
+_**IMPORTANT:**_ Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives. You should not enable houses if your server uses the main scoreboard for other purposes. 
 
 ## House Names
 
@@ -142,6 +160,20 @@ The object type to be user for broomsticks.
     witchDrop: false
 
 Set whether witches will drop a random wand on death. 
+
+## Broomstick
+
+    broomstick: STICK
+
+Set the item to use for broomsticks.
+
+# Divination
+
+## Divination
+
+    divinationMaxDays: 4
+
+Sets the maximum number of Minecraft days a prophecy can be made for (1 day = 20 minutes). The default value is 4.
 
 # Save Config
 
