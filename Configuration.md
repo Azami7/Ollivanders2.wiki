@@ -115,6 +115,12 @@ Set whether Ollivanders2 houses are enabled.
 
 _**IMPORTANT:**_ Ollivanders2 houses will take over your server's main scoreboard and will unregister any previous objectives. You should not enable houses if your server uses the main scoreboard for other purposes. 
 
+## Sorting Announcements
+
+    displayMessageOnSort: false
+
+Whether to display sorting announcements to all players via banner announcements.
+
 ## House Names
 
     gryffindorName: "Gryffindor"
