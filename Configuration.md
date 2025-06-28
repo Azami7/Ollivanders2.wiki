@@ -149,12 +149,6 @@ Years can be used to track player's progress through their magical education. Wh
 
 # Magical Items
 
-## Floo Powder
-
-    flooPowder: REDSTONE
-
-The block type to be used for floo powder.
-
 ## Broomsticks
 
     broomstick: STICK
@@ -194,6 +188,20 @@ When this is enabled, the server will save all plugin data once an hour. This is
     archivePreviousBackup: true
 
 When enabled, the server will move the last backup to the ```/plugins/Ollivanders2/archive``` directory before saving. It is recommended this be turned on to prevent data loss in the case of plugin data corruption.
+
+# Floo Network
+
+## Floo Powder
+
+    flooPowder: REDSTONE
+
+The block type to be used for floo powder.
+
+## Active floo fireplace effect
+
+    soulFireFlooEffect: false
+
+Whether to use soulfire or the legacy mob spawner flames to indicate an active floo fireplace
 
 # Zones
 
