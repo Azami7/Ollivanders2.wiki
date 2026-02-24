@@ -33,7 +33,7 @@ The color for all messages sent to players by Ollivanders2. See http://minecraft
 
     showLogInMessage: false
 
-When set to true, shows a message on join that shows information about the player's progression in the game such as next milestone (find a wand, learn a spell) and house standing (if houses are enabled).
+When set to true, sends the player a message on join that shows information about the player's progression in the game such as next milestone (find a wand, learn a spell) and house standing (if houses are enabled).
 
 # Spell Casting
 
