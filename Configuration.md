@@ -270,13 +270,6 @@ Turns on debug output in your logs. This can also be toggled on and off in game 
 
      debug: false
 
-## Override MC version check
-Override version checks. This will force the plugin to load regardless of MC api version. Note, this only disables the plugin's internal version check, it cannot override spigot's API check.
-
-**IMPORTANT**: Backup your plugins/Ollivanders2 directory before enabling this option - running unsupported versions may corrupt plugin data.
-
-     overrideVersionCheck: false
-
 # Permission
 
 Permissions can be give users access to Ollivanders2 commands. 
