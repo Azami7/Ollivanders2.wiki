@@ -29,12 +29,6 @@ The distance, in blocks, that other players will see spells cast in chat. This m
 
 The color for all messages sent to players by Ollivanders2. See http://minecraft.tools/en/color-code.php
 
-## Log In Message
-
-    showLogInMessage: false
-
-When set to true, sends the player a message on join that shows information about the player's progression in the game such as next milestone (find a wand, learn a spell) and house standing (if houses are enabled).
-
 # Spell Casting
 
 ## Book Learning 
