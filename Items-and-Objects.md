@@ -81,7 +81,7 @@ You can obtain a base broom with the Item manager
 
 Or you can create one using the broomstick recipe:
 
-![Broomstick Recipe](https://s3-us-west-2.amazonaws.com/pottercraft/broomstick_recipe.png)
+![Broomstick Recipe](https://pottercraft.s3.us-west-2.amazonaws.com/broomstick_recipe.png)
 
 #### Enchanting a broom
 
