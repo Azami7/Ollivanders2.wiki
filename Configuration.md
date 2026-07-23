@@ -99,6 +99,12 @@ When enabled, if a player is attacked by an angry wolf, there is a chance they w
 
 This increases the speed spell projectiles are created. Set to false by default as this can cause performance issues for less powerful servers.
 
+## Spell Cooldown
+
+    spellCooldown: true
+
+This enables spell cooldowns so that players do not have effectively infinite mana/energy. The default cooldown is 45-seconds, though some simple spells like LUMOS/NOX are less and most offensive Newt-level spells are higher.
+
 # Houses and Years
 
 ## Houses
