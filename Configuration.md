@@ -103,7 +103,7 @@ This increases the speed spell projectiles are created. Set to false by default 
 
     spellCooldown: true
 
-This enables spell cooldowns so that players do not have effectively infinite mana/energy. The default cooldown is 45-seconds, though some simple spells like LUMOS/NOX are less and most offensive Newt-level spells are higher.
+This enables spell cooldowns so that players do not have effectively infinite mana/energy. The default cooldown is 45-seconds, though some simple spells like LUMOS/NOX are less and most offensive Newt-level spells are higher. Admins are exempt from spell cooldown.
 
 # Houses and Years
 
