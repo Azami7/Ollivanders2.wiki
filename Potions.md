@@ -65,7 +65,7 @@ Brewing a potion successfully requires careful reading and instruction following
 
 All potion brewing requires:
 * A cauldron
-* A hot block (usually fire or lava)
+* A hot block (ex. fire, magma cube, or lava)
 * Water
 * A glass bottle
 * Your wand
