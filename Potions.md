@@ -51,17 +51,9 @@ Gives the admin the potion ingredient with that name.
 
 # Gameplay
 
-## Ingredients (2.2.8 and later)
+## Ingredients 
 
 Potions require specialized ingredients such as mandrake leaves or chizpurfle fangs to brew successfully. These ingredients are based on default Minecraft items. Using the default item the ingredient is derived from will brew something, but it will not be the right potion.
-
-### 2.2.8 Upgrade Notes
-
-If your server uses potions, the change from basic MC items to specialized potion ingredients may break/disrupt gameplay. 
-
-1. All potions ingredients are accessible to the server admin using the ingredients commands above. Each server admin needs to decide how to make them available to players.
-2. Potions books have been updated to show the ingredient names in the potions recipes. Older versions of the books will show the wrong ingredients and need to be replaced.
-3. Potion recipes have changed to match the canonical recipe from the HP universe.
 
 ## Learning Potions
 
